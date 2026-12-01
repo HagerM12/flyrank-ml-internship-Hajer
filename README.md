@@ -1,4 +1,14 @@
----
+# FlyRank ML Internship — Hajer
+
+**Applied Search Intelligence: Google Search Ranking & Discoverability**
+
+## My Learning Journey
+
+**Intern:** Hajer Mohammed Babiker
+
+**Track:** Machine Learning
+
+**Program:** FlyRank ML Internship
 
 ## My Learning Journey
 
